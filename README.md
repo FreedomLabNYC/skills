@@ -17,6 +17,7 @@ Downloadable skill packages for AI agents. Each skill teaches your agent a speci
 | [Nostr App Development](nostr-app-development/) | Build Nostr relay read/write apps, NIP-05 verification, livestream announcements + stdlib relay probe || [Hermes Gadget Boards](hermes-gadget-boards/) | Flash and pair ESP32-S3 hold-to-talk voice boards for a local Hermes gateway, with field-verified bring-up data || [MediaMTX Livestream Hub](mediamtx-livestream-hub/) | Self-hosted RTMP ingest → HLS out → platform restream fanout → Nostr announce || [Voice Transcribe](voice-transcribe/) | Local faster-whisper transcription with optional Ollama summaries/action items |
 | [Android TV ADB Debloater](android-tv-adb-debloater/) | Debloat, launcher-swap, and video-wallpaper an NVIDIA Shield / Android TV box over Wi-Fi ADB |
 | [Tailscale Hermes Remote](tailscale-hermes-remote/) | Reach a self-hosted Hermes dashboard from iOS/desktop over your tailnet — no public ports |
+| [Omarchy Shell IPC Ops](omarchy-shell-ipc-ops/) | Drive/debug the quickshell bar via `omarchy-shell` IPC |
 | [Desktop Activity Forensics](desktop-activity-forensics/) | Trace what opened a window on the desktop, attribute it, fix the source |
 | [Brave Site Standalone App](brave-site-standalone-app/) | Turn any website into its own isolated Brave app window on Omarchy |
 | [Disk Space Triage](disk-space-triage/) | Free disk space safely: triage, consent-gated deletes, verify |
