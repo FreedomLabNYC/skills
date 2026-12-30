@@ -3,6 +3,8 @@ name: wayland-desktop-app-ops
 category: devops
 version: 1.0.0
 description: Install/launch GUI apps from the agent shell on Hyprland.
+author: Freedom Lab NYC
+license: MIT
 metadata:
   hermes:
     tags: [wayland, hyprland, desktop, appimage, gui]
